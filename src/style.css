@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+/* red-hat-display-500 - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/red-hat-display-v21-latin-500.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* red-hat-display-700 - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/red-hat-display-v21-latin-700.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* red-hat-display-900 - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/red-hat-display-v21-latin-900.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@theme {
+  /* Font Family */
+  --font-red-hat: "Red Hat Display", "sans-serif";
+
+  /* Colors */
+  --color-blue-150: hsl(224, 100%, 92%);
+  --color-blue-950: hsl(223, 47%, 23%);
+
+  /* Corner radius */
+  --radius-20: 20px;
+}
+
+
+/* Text Preset 1-2  */
+
+@utility tp1 {
+  font-family: var(--font-red-hat);
+  font-weight: 900;
+  font-size: 1.75rem; /* 28px */
+  line-height: 135%;
+}
+
+@utility tp2 {
+  font-family: var(--font-red-hat);
+  font-weight: 900;
+  font-size: 1.375rem; /* 22px */
+  line-height: 135%;
+}
+
+/* Text Preset 3    */
+
+@utility tp3-black {
+  font-family: var(--font-red-hat);
+  font-weight: 900;
+  font-size: 1rem; /* 16px */
+  line-height: 165%;
+}
+
+@utility tp3-bold {
+  font-family: var(--font-red-hat);
+  font-weight: 700;
+  font-size: 1rem; /* 16px */
+  line-height: 165%;
+}
+
+@utility tp3-medium {
+  font-family: var(--font-red-hat);
+  font-weight: 500;
+  font-size: 1rem; /* 16px */
+  line-height: 165%;
+}
+
+/* Text Preset 4    */
+
+@utility tp4-black {
+  font-family: var(--font-red-hat);
+  font-weight: 900;
+  font-size: 0.9375rem; /* 15px */
+  line-height: 165%;
+}
+
+@utility tp4-bold {
+  font-family: var(--font-red-hat);
+  font-weight: 700;
+  font-size: 0.9375rem; /* 15px */
+  line-height: 165%;
+}
+
+@utility tp4-medium {
+  font-family: var(--font-red-hat);
+  font-weight: 500;
+  font-size: 0.9375rem; /* 15px */
+  line-height: 165%;
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/images/favicon-32x32.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./src/style.css">
+  <title>order-summary-component</title>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-blue-100 bg-no-repeat bg-[url(/images/pattern-background-mobile.svg)] bg-size-[100%] sm:bg-[url(/images/pattern-background-desktop.svg)] sm:bg-contain">
+  <!-- Card container; where the card sits -->
+  <div class="card-container w-[327px] sm:w-md h-[573px] sm:h-[697px] sm flex flex-col items-center rounded-20 overflow-hidden bg-white shadow-xl/20 shadow-blue-500" >
+    <!-- Card -->
+    <div class="card flex flex-col items-center gap-8 sm:gap-12" >
+      <!-- Card image -->
+      <img src="./images/illustration-hero.svg" alt="illustration of a person listening music">
+      <!-- Card content starts -->
+      <div class="card__content w-[279px] sm:w-[354px]">
+        <!-- Card order-summary -->
+        <div class="card__order-summary w-[263px] sm:w-full mx-auto text-center mb-6 sm:mb-4" >
+          <h3 class="tp2 sm:tp1 mb-4">Order Summary</h3>
+          <p class="tp4-medium sm:tp3-medium text-gray-600">
+            You can now listen to millions of songs, audiobooks, and podcasts on any
+            device anywhere you like!
+          </p>
+        </div>
+        <!-- Card plan -->
+        <div class="card__plan bg-blue-50 rounded-xl p-4 sm:p-6 mb-6 sm:mb-8">
+          <div class="plan flex justify-between items-center">
+            <div class="plan__info flex gap-4">
+              <img src="./images/icon-music.svg" aria-hidden="true" class="size-12">
+              <div class="plan__text">
+                <p class="tp4-black sm:tp3-black text-blue-950">Annual Plan</p>
+                <p class="tp4-medium sm:tp3-medium text-gray-600">$59.99/year</p>
+              </div>
+            </div>
+            <a href="#" class="tp4-bold sm:tp3-bold text-blue-700 hover:text-purple-500 transition-colors duration-300" >Change</a>
+          </div>
+        </div>
+        <!-- Card payment -->
+        <div class="card__payment flex flex-col">
+          <button class="h-[50px] tp3-black bg-blue-700 hover:bg-purple-500 hover:opacity-80 transition-all duration-300 text-white rounded-xl  shadow-xl/20 shadow-blue-700 mb-6 sm:mb-8">Proceed to Payment</button>
+          <button class="tp3-black text-gray-600 hover:text-blue-950 transition-colors duration-300">Cancel Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Script -->
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
